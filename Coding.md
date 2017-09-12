@@ -54,13 +54,13 @@ Functions are chunks of code grouped together and named so they can be repeated 
 
         currentText = texts;
         textCheckArray = [];
-	var tempStr:String = currentText;
-	if (fontBold == true) { tempStr = "<b>"+tempStr+"</b>";	}
-	tempStr = "<font size = '"+fontSize+"' color = '#"+fontColor+"'>"+tempStr+"</font>";
-	outputWindow.htmlText = tempStr;
-	//if (bgC.visible == true){	outputWindow.textColor = 0xFFFFFF; }
-	outputWindow.scrollV = 0;
-	scrollBar1.update();
+        var tempStr:String = currentText;
+        if (fontBold == true) { tempStr = "<b>"+tempStr+"</b>";	}
+        tempStr = "<font size = '"+fontSize+"' color = '#"+fontColor+"'>"+tempStr+"</font>";
+        outputWindow.htmlText = tempStr;
+        //if (bgC.visible == true){	outputWindow.textColor = 0xFFFFFF; }
+        outputWindow.scrollV = 0;
+        scrollBar1.update();
     }
 
 This looks complicated at first, but let's break it down.
@@ -79,17 +79,17 @@ The first line is as follows.
 
 Now let's check this section, the stuff inside the function.
 
-`
+
 	(1)currentText = texts;
         (2)textCheckArray = [];
-	(3)var tempStr:String = currentText;
-	if (fontBold == true) { tempStr = "<b>"+tempStr+"</b>";	}
-	tempStr = "<font size = '"+fontSize+"' color = '#"+fontColor+"'>"+tempStr+"</font>";
-	(4)outputWindow.htmlText = tempStr;
-	//if (bgC.visible == true){	outputWindow.textColor = 0xFFFFFF; }
-	(5)outputWindow.scrollV = 0;
-	(6)scrollBar1.update();
-`
+        (3)var tempStr:String = currentText;
+        if (fontBold == true) { tempStr = "<b>"+tempStr+"</b>";	}
+        tempStr = "<font size = '"+fontSize+"' color = '#"+fontColor+"'>"+tempStr+"</font>";
+        (4)outputWindow.htmlText = tempStr;
+        //if (bgC.visible == true){	outputWindow.textColor = 0xFFFFFF; }
+        (5)outputWindow.scrollV = 0;
+        (6)scrollBar1.update();
+
 
 1. currentText is a variable that just helps the game track what the viewable text currently is. It is used later for tacking more text onto what already exists, allowing for the dynamic text the player sees.
 2. textCheckArray is an array that is used to make sure we're not spamming the same text over and over. It's not used much more here, but here we're clearing it by setting it to a blank array, since textL is for fresh text.
