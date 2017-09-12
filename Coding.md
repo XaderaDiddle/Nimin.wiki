@@ -53,7 +53,6 @@ Functions are chunks of code grouped together and named so they can be repeated 
 function textL(texts:String):void {
         currentText = texts;
         textCheckArray = [];
-	
 	var tempStr:String = currentText;
 	if (fontBold == true) { tempStr = "<b>"+tempStr+"</b>";	}
 	tempStr = "<font size = '"+fontSize+"' color = '#"+fontColor+"'>"+tempStr+"</font>";
