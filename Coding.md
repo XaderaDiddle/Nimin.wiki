@@ -51,8 +51,8 @@ Functions are chunks of code grouped together and named so they can be repeated 
 
 `
 function textL(texts:String):void {
-	currentText = texts;
-	textCheckArray = \[\];
+        currentText = texts;
+        textCheckArray = [];
 	
 	var tempStr:String = currentText;
 	if (fontBold == true) { tempStr = "<b>"+tempStr+"</b>";	}
@@ -82,7 +82,7 @@ Now let's check this section, the stuff inside the function.
 
 `
 	(1)currentText = texts;
-	(2)textCheckArray = \[\];
+        (2)textCheckArray = [];
 	(3)var tempStr:String = currentText;
 	if (fontBold == true) { tempStr = "<b>"+tempStr+"</b>";	}
 	tempStr = "<font size = '"+fontSize+"' color = '#"+fontColor+"'>"+tempStr+"</font>";
