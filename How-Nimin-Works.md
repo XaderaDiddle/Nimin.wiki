@@ -1,4 +1,4 @@
-#How Nimin Works
+# How Nimin Works #
 
 There's several components that make up Nimin and are necessary for working with the code.
 
