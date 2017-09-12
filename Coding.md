@@ -83,7 +83,6 @@ Now let's check this section, the stuff inside the function.
 `
 	(1)currentText = texts;
 	(2)textCheckArray = [];
-	
 	(3)var tempStr:String = currentText;
 	if (fontBold == true) { tempStr = "<b>"+tempStr+"</b>";	}
 	tempStr = "<font size = '"+fontSize+"' color = '#"+fontColor+"'>"+tempStr+"</font>";
