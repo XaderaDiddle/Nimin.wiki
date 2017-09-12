@@ -74,7 +74,7 @@ The first line is as follows.
 1. Every function in Actionscript needs to be started with the word "function" so the code knows it's specially defined. There's also a "public" or "private" that can be placed in front to identify what can access that function, but I avoid that in Nimin.
 2. "textL" here is the name of the function. It's short for "text Large", meaning posting text to the Large window of the game. If I ever want to show text on the large window, I call "textL("some text")" in the code. It differs from "textLP" in that textL clears out what's currently in the window and starts fresh, while textLP (text Large Plus) simply adds to what's already there.
 3. These are the requirements the function needs when you call it. There can be any number of requirements, and they can be of many different types. Here, the requirement is a "String", and for the function will set that String to be the variable "texts". So, if I say textL("some text"), the function is going to pick up "some text" as the String, and say texts = "some text".
-4. After the colon is what the function can "return". In the case of "void", I'm not expecting anything back when I call textL, I just expect textL to do its own thing. But, if you look at the functions for [Descriptions](https://github.com/XaderaDiddle/Nimin/blob/master/Nimin%20v1/code/Descriptions.as), they usually say "String" instead. That means the function will pass back a String that I can use for something else (such as filling in a word in a sentence.
+4. After the colon is what the function can "return". In the case of "void", I'm not expecting anything back when I call textL, I just expect textL to do its own thing. But, if you look at the functions for [Descriptions](https://github.com/XaderaDiddle/Nimin/blob/master/Nimin%20v1/code/Descriptions.as), they usually say "String" instead. That means the function will pass back a String that I can use for something else (such as filling in a word in a sentence).
 5. The open brace means the start of the actual logic of the function. Braces hold together chunks of code so the system knows where the function starts and stops. You see one at the end of the function as well, encapsulating the chunk.
 
 Now let's check this section, the stuff inside the function.
@@ -102,7 +102,7 @@ As you can see, that is a loooot of steps, just to update the text the player se
 
 ### Objects
 
-Actionscript is an Object-Oriented language. That means everything is focused around using an "object". And object is an instance of a "class", and every object has its own set of "functions" and "variables" tracked separately, based on how the "class" is defined.
+Actionscript is an Object-Oriented language. That means everything is focused around using an "object". An object is an instance of a "class", and every object has its own set of "functions" and "variables" tracked separately, based on how the "class" is defined.
 
 And that probably sounds like gibberish. So here's a better way of explaining it.
 
