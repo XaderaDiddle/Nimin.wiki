@@ -50,18 +50,18 @@ https://github.com/XaderaDiddle/Nimin/blob/master/Nimin%20v1/code/Nimin%20v1.as#
 Functions are chunks of code grouped together and named so they can be repeated over and over again. Let's jump right to an example, what Nimin uses to put text up on the screen for the player to see.
 
 `
-function textL(texts:String):void \{
+function textL(texts:String):void {
 	currentText = texts;
-	textCheckArray = [];
+	textCheckArray = \[\];
 	
 	var tempStr:String = currentText;
-	if (fontBold == true) \{ tempStr = "<b>"+tempStr+"</b>";	\}
+	if (fontBold == true) { tempStr = "<b>"+tempStr+"</b>";	}
 	tempStr = "<font size = '"+fontSize+"' color = '#"+fontColor+"'>"+tempStr+"</font>";
 	outputWindow.htmlText = tempStr;
-	//if (bgC.visible == true)\{	outputWindow.textColor = 0xFFFFFF; \}
+	//if (bgC.visible == true){	outputWindow.textColor = 0xFFFFFF; }
 	outputWindow.scrollV = 0;
 	scrollBar1.update();
-\}
+}
 `
 
 This looks complicated at first, but let's break it down.
@@ -82,7 +82,7 @@ Now let's check this section, the stuff inside the function.
 
 `
 	(1)currentText = texts;
-	(2)textCheckArray = [];
+	(2)textCheckArray = \[\];
 	(3)var tempStr:String = currentText;
 	if (fontBold == true) { tempStr = "<b>"+tempStr+"</b>";	}
 	tempStr = "<font size = '"+fontSize+"' color = '#"+fontColor+"'>"+tempStr+"</font>";
