@@ -36,7 +36,7 @@ location = "Swamp"
 Then, you can access the variable later and try to do something with it.
 
 `
-textLP("You are now in a "+ location +", have fun!).
+textLP("You are now in a "+ location +", have fun!").
 `
 
 The above results in a player seeing "You are now in a Swamp, have fun!".
