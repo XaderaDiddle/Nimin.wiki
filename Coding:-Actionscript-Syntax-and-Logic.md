@@ -1,4 +1,4 @@
-## Actionscript Syntax
+## Actionscript Syntax and Logic
 
 Just like every coding language, Actionscript has it's own requirements for writing code, a syntax. Think of it like grammar rules.
 
